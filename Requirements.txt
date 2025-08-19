@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langgraph
+langchain-groq
+dotenv
+pydantic
+PyPDF2
